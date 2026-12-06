@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "count": 199,
+  "count": 200,
   "reports": [
     {
       "slug": "education-resourses/programming/programming-language-guides/go/go",
@@ -4300,6 +4300,42 @@
       "last_checked": "2026-08-28",
       "updated": "2026-08-28",
       "summary": "Archon Horizon 把 Archon 的单项目自动化扩展成“多个 team 在一个数学 workspace 中持续工作”的 orchestration layer；它最有价值的不是单轮 proof prompt，而是 durable state、provenance、budget、resume、freeze 与跨 run 协作 [GH:readme"
+    },
+    {
+      "slug": "other/argus",
+      "route": "/analysis/other/argus",
+      "title": "Argus",
+      "repo_url": "https://github.com/Ray-lea/Argus",
+      "category": "other",
+      "directory": "other",
+      "tags": [
+        "windows",
+        "desktop",
+        "system-monitor",
+        "process-manager",
+        "task-manager",
+        "rust",
+        "gpui"
+      ],
+      "primary_language": "Rust",
+      "stars": 5107,
+      "status": "active",
+      "ratings": {
+        "capability": 4,
+        "usability": 4,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 3,
+        "recommendation": 3
+      },
+      "overall_score": 3.3,
+      "last_checked": "2026-12-06",
+      "updated": "2026-12-06",
+      "summary": "面向想把进程排查、托盘监控与历史曲线放进同一个 Windows 工具的用户；先把 Argus 当补充工具，而不是替换系统任务管理器。[Docs:stable][Docs:operation]"
     },
     {
       "slug": "ai-programs/agent-infrastructure/browser-use",
