@@ -1,7 +1,7 @@
 ---
 title: "Penpot"
 created: 2026-06-18
-updated: 2026-07-25
+updated: 2026-12-15
 type: repository-analysis
 repo_url: "https://github.com/penpot/penpot"
 category: "work-tools/design-tools"
@@ -10,17 +10,17 @@ previous_repo: ""
 successor: ""
 primary_language: "Clojure"
 license: "MPL-2.0"
-stars: 57295
-forks: 3796
-last_checked: 2026-07-25
-last_verified: 2026-07-25
-evidence: "GitHub authenticated API + current README/releases/official docs + GitHub advisories + shallow local scan; no local build/test/self-hosting or collaboration smoke test run"
+stars: 63501
+forks: 4564
+last_checked: 2026-12-15
+last_verified: 2026-12-15
+evidence: "Authenticated GitHub metadata, releases, issues and advisories, pinned develop source, official docs and registry tag checks. No build, deployment, migration, collaboration, format conversion or MCP smoke, and no benchmark."
 archived_reason: ""
 docker_support: true
 gpu_required: false
-estimated_cpu: "moderate for small teams; collaboration/exporter workloads and JVM/backend load scale with users and file complexity"
-estimated_memory: "moderate-to-high; JVM backend, frontend/exporter services, PostgreSQL and collaboration workloads need production sizing"
-estimated_storage: "project files, assets, media, PostgreSQL data and backups dominate storage"
+estimated_cpu: "Unmeasured. Size JVM, exporters and browser workloads separately."
+estimated_memory: "Unmeasured. JVM, PostgreSQL, Valkey and headless browser export all contribute."
+estimated_storage: "PostgreSQL, file/media storage and backups. Budget migration scratch space."
 status: active
 ratings:
   capability: 4
@@ -35,170 +35,125 @@ ratings:
   recommendation: 4
 overall_score: 3.7
 sources:
-  - "[GH] https://github.com/penpot/penpot"
-  - "[GH:api] https://api.github.com/repos/penpot/penpot queried 2026-07-25 via gh auth; stars=57295, forks=3796, subscribers=279, REST open_issues_count=714, created_at=2015-12-29, pushed_at=2026-07-24T12:28:54Z, default_branch=develop, license=MPL-2.0, primary_language=Clojure, archived=false, disabled=false"
-  - "[GH:issues-prs] GitHub search API queried 2026-07-25; open issues=638, open PRs=75; REST open_issues_count includes PRs but differed by one from the separately indexed search totals at query time"
-  - "[GH:releases] https://api.github.com/repos/penpot/penpot/releases queried 2026-07-25; latest 2.17.0 published 2026-07-22; previous sampled releases 2.16.2, 2.16.1, 2.16.0"
-  - "[GH:release-2.17] https://github.com/penpot/penpot/releases/tag/2.17.0 inspected via GitHub API 2026-07-25; highlights include WASM/Skia prototype-viewer rendering instead of SVG, plugin API variant retrieval, token/design enhancements, CORS hardening and an MCP plugin-communication concurrency limiter"
-  - "[GH:community] https://api.github.com/repos/penpot/penpot/community/profile queried 2026-07-25; health_percentage=87; README, license, code_of_conduct, CONTRIBUTING and PR template present; issue template absent in profile"
-  - "[GH:advisories] https://api.github.com/repos/penpot/penpot/security-advisories?per_page=100 queried 2026-07-25; returned the same 4 published advisories: GHSA-4937-35vc-hqjj critical account takeover, API metadata reports vulnerable_version_range <=2.15.0 and patched_versions 2.14.5 (version/branch semantics need advisory-level checking before operations); GHSA-22qr-rp27-j9wm high unauthenticated MCP /execute RCE patched 2.15.0; GHSA-35g2-w7f6-8v9h high authenticated SSRF patched 2.15.0; GHSA-xp3f-g8rq-9px2 high arbitrary file read patched 2.13.2"
-  - "[GH:local-scan] local shallow clone /opt/data/tmp/github-repo-wiki-freshness-audit/repos/penpot at commit 66bb6a11dfb1fc708a5c8165f8eaa4222e233bb2 inspected 2026-07-25; git ls-files=5969, markdown/rst/adoc files=156, test/spec/bench-ish paths=671, GitHub workflows=23; inspected README.md, LICENSE, SECURITY.md, CONTRIBUTING.md and project manifests"
-  - "[Docs:self-host] https://help.penpot.app/technical-guide/getting-started/ fetched 2026-07-25; official guide lists Docker Compose, official Helm/Kubernetes/OpenShift/Rancher, Elestio and TrueNAS, notes cloud/self-hosted experience equivalence and that images follow SaaS updates"
-  - "[Docs:architecture] https://help.penpot.app/technical-guide/developer/architecture/ fetched 2026-07-25; official architecture describes ClojureScript/React SPA served statically, Clojure/JVM backend, PostgreSQL persistence and shared front/back code/data structures"
-  - "[Docs:MCP] https://help.penpot.app/mcp/ fetched 2026-07-25; official docs describe remote/local MCP, MCP keys, currently focused page/active-tab semantics, read/write tools and explicit advice to start read-only and make small reversible changes"
+  - "[GH] https://github.com/penpot/penpot/blob/926ab0347299e951c549412035f0fdc5ae30f8ac/README.md · product scope, open standards, integrations and paid Enterprise controls. Root LICENSE is MPL-2.0."
+  - "[GH:api] https://api.github.com/repos/penpot/penpot · 2026-12-15: created_at=2015-12-29, develop, Clojure, MPL-2.0, archived=false, stars=63501, forks=4564, REST open_issues_count=904 inclusive of PRs."
+  - "[GH:community] https://api.github.com/repos/penpot/penpot/community/profile and /contributors · 2026-12-15: community health=87, CONTRIBUTING and code of conduct present, contributors sample shows several recurring contributors."
+  - "[GH:issues] 2026-12-15 authenticated GraphQL open counts: 773 issues, 131 PRs. Open sample https://github.com/penpot/penpot/issues/13802 (plugin-created shapes on a new page not rendered in another session) and https://github.com/penpot/penpot/issues/13804 (Inspect localization). https://github.com/penpot/penpot/pull/13807 is an open UI refactor sample."
+  - "[GH:release] https://github.com/penpot/penpot/releases/tag/2.20.0 · latest stable checked 2026-12-15, published 2026-12-09 UTC. Earlier sample 2.19.5, 2.19.4, 2.19.3. Release adds MCP OAuth and describes legacy-db compatibility, snapshot RPC file-id and migration rules."
+  - "[GH:runbook] https://github.com/penpot/penpot/blob/926ab0347299e951c549412035f0fdc5ae30f8ac/operations/2.20.0-unified.md · large-instance runbook for file_change partitioning, file_data storage reference and audit-log consumer changes. See release note for the audit-log consumer handover when the specified flags were enabled in 2.19."
+  - "[GH:advisories] https://api.github.com/repos/penpot/penpot/security-advisories?per_page=100 · 2026-12-15 returned 37 published records: 4 critical, 11 high, 18 medium, 4 low. Samples: https://github.com/penpot/penpot/security/advisories/GHSA-9wg6-cgj3-jccq (cross-tenant file disclosure on import; penpot, >=2.4.0 through 2.18.6, fixed 2.18.7/2.19.0), https://github.com/penpot/penpot/security/advisories/GHSA-pf4p-35w6-gcqc (file read in thumbnail endpoints; penpot/penpot, <2.18.6, fixed 2.18.6), https://github.com/penpot/penpot/security/advisories/GHSA-qwhj-rchj-58mg (follow-up SVG sanitizer fix; penpot, <2.19.1, fixed 2.19.1), https://github.com/penpot/penpot/security/advisories/GHSA-22qr-rp27-j9wm (historical MCP REPL entry, range 'all', fixed 2.15.0 as reported by API, verify component/version semantics), https://github.com/penpot/penpot/security/advisories/GHSA-4937-35vc-hqjj (account takeover, API reports <=2.15.0 and patched 2.14.5, branch/version semantics require advisory-level verification)."
+  - "[Docs:arch] https://help.penpot.app/technical-guide/developer/architecture/ · accessed 2026-12-15, ClojureScript/React SPA, backend and PostgreSQL architecture."
+  - "[GH:changes] https://github.com/penpot/penpot/tree/926ab0347299e951c549412035f0fdc5ae30f8ac · `common/src/app/common/files/{changes,changes_builder}.cljc`, `frontend/src/app/main/data/{changes,persistence}.cljs`, `backend/src/app/rpc/commands/files_update.clj` (permission check, xact lock, process/apply changes, accepted prefix, file-change notification). This is develop-source evidence, not release verification."
+  - "[GH:render] https://github.com/penpot/penpot/tree/926ab0347299e951c549412035f0fdc5ae30f8ac/render-wasm · README, Cargo.toml and docs/rendering_architecture.md describe Rust/Skia WASM and frontend/exporter build targets. Earlier 2.17.0 release https://github.com/penpot/penpot/releases/tag/2.17.0 describes prototype viewer use of WASM."
+  - "[GH:code] https://github.com/penpot/penpot/tree/926ab0347299e951c549412035f0fdc5ae30f8ac · modules frontend/backend/common/exporter/render-wasm/plugins/mcp; `frontend/test/frontend_tests/data/changes_wasm_sync_test.cljs`, `mcp/packages/server/src/PenpotMcpServer.http.test.ts`, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md and `.github/workflows/`."
+  - "[Docs:self-host] https://help.penpot.app/technical-guide/getting-started/ · read 2026-12-15, official self-host guide and image publication. Compose sample at https://github.com/penpot/penpot/blob/926ab0347299e951c549412035f0fdc5ae30f8ac/docker/images/docker-compose.yaml contains frontend/backend/exporter, PostgreSQL, Valkey and optional services. Verified Docker Hub 2.20.0 tag API responses for penpotapp/backend, frontend, exporter and mcp."
+  - "[Docs:MCP] https://help.penpot.app/mcp/ · read 2026-12-15, remote setup with OAuth or MCP key, local mode, session/file targeting and read/write work. The architecture details are in `mcp/README.md` and `mcp/packages/server/src/PenpotMcpServer.ts` at 926ab0347299e951c549412035f0fdc5ae30f8ac (Plugin API via connected workspace; some tools use backend directly)."
+  - "[GH:FigCraft] https://github.com/storytold/figcraft/blob/2d6b9c4c4be8c007d4e0a33a925e64698662b64d/docs/penpot.md · FigCraft's Penpot 2.x ZIP bridge, coverage, warnings and limits. FigCraft README at the same revision documents the independent offline editor and preview collaboration."
 ---
 
 # Penpot
 
-> Open-source design platform：面向设计-代码协作、自托管和 open standards 的 Figma-like 设计系统平台，技术栈以 Clojure/ClojureScript 为核心。
+> 可自托管的浏览器设计协作平台。团队在同一工作区维护设计文件、组件库和设计 token，并通过 Inspect 向开发交付设计属性。
 >
-> **状态**: `active` · **总分**: 3.7/5 · **推荐度**: 4/5
+> **状态** `active` · **总分** 3.7/5 · **推荐度** 4/5
 
 ## 一句话总结
 
-Penpot 是少数真正成熟的开源设计平台之一，适合需要自托管、开放格式、设计系统和 design-code collaboration 的团队；但已披露的多个高危/严重 GHSA 使安全评分必须保守。
+需要管理团队设计文件和设计系统，又希望掌握托管环境的团队值得试点 Penpot。生产采用取决于版本维护、权限验收和迁移演练。[GH][Docs:self-host][GH:release]
 
 ## 总体评价
 
-Penpot 的定位非常清楚：open-source design platform for teams that build digital products at scale，强调 self-hosting、open standards（SVG/CSS/HTML/JSON）、real-time collaboration、design tokens、plugin system、API/webhooks 与 MCP server [GH]。它不是单纯画图工具，而是“设计基础设施”：设计、代码、AI workflow、团队协作和自托管治理交织在一起。
+Penpot 的浏览器编辑器、后端、数据存储和导出构成一套完整产品。前后端共享 CLJC 的文档 change 逻辑，用户编辑先在工作区形成 commit，再交后端校验、持久化并通知其他客户端。渲染另走 Rust/Skia WASM 路径。这样可以把设计语义、权限确认与像素生成分开理解。[Docs:arch][GH:changes][GH:render]
 
-技术上，它也有辨识度。官方 architecture 文档说 Penpot 是典型 SPA：ClojureScript + React frontend，由 static web server 提供；Clojure backend 运行在 JVM 上，数据持久化在 PostgreSQL，前后端可共享代码和数据结构 [Docs:architecture]。current local scan 显示 5969 tracked files、671 test/spec/bench-ish paths、23 workflows，并包含 backend、frontend、common、exporter、render-wasm、plugins、mcp 等目录 [GH:local-scan]。
-
-成熟度和社区都强：2015 建仓，2026-07 快照有 57k stars，2.17.0 于 2026-07-22 发布 [GH:api][GH:releases]。这次 release 把 prototype viewer 从 SVG renderer 切到 WASM/Skia，同时扩展 token/plugin API，并加入 CORS 与 MCP 通信 hardening [GH:release-2.17]。但安全面不能美化：本次 GitHub Security Advisories 仍查到 4 个 published advisories，其中包括 critical account takeover、高危 MCP unauthenticated `/execute` RCE、高危 SSRF 和 arbitrary file read；虽然均记录 patched versions，但这些说明 Penpot 的协作平台 + 插件/MCP + 文件/媒体处理攻击面真实存在 [GH:advisories]。
+2.20.0 的取舍集中在运行维护。旧文件数据后端的写路径退役，数据库迁移和快照 RPC 有升级要求，MCP 客户端可以在支持的实例使用 OAuth。自托管团队应把这些变化与历史安全公告一起纳入版本维护计划。[GH:release][GH:runbook][GH:advisories][Docs:MCP]
 
 ## 推荐度：4/5
 
-对目标用户——需要自托管设计平台、想研究 Clojure/ClojureScript 大型产品、需要 design systems / tokens / plugin / API / MCP 组合的人——推荐度是 4/5，但生产自托管应理解为 **patched-version-gated controlled pilot / controlled adoption**，不是无条件上线建议。
-
-给 4 的理由：Penpot 在开源设计工具里稀缺且成熟，MPL-2.0 许可较友好，自托管路径官方化，文档和社区都较完整；对设计-代码协作场景，open standards 与 developer-friendly inspect/API/plugin/MCP 是明确差异点 [GH][Docs:self-host][Docs:MCP]。
-
-不直接给 5：一是 Figma 级产品能力和生态仍需要实际团队试用验证；二是已披露安全 advisories 的级别很高；三是自托管设计协作平台的运维、升级、备份、权限和外部暴露面都不可忽略。
+对需要自托管的产品设计团队、负责设计系统和开发交付的工程团队，Penpot 值得用一个真实项目试点。验收范围包括共享组件和 token、两人同时编辑、权限、导出、数据库与素材恢复。大实例或启用了相应审计日志功能的实例应在升级前核对 2.20.0 指南。高级组织治理功能需另外确认 Enterprise 的能力和授权条件。[GH][Docs:self-host][GH:release][GH:runbook]
 
 ## 优势
 
-1. **产品定位稀缺**：开源、自托管、设计协作、设计系统、open standards 同时成立的项目不多 [GH]。
-2. **设计-代码桥梁强**：Inspect mode、SVG/CSS/HTML、Design Tokens、API/webhooks、plugin system、MCP server 都服务于 design-code workflow [GH][Docs:MCP]。
-3. **自托管选项明确**：官方 self-hosting guide 提供 Docker Compose、Kubernetes/Helm、OpenShift/Rancher、Elestio、Truenas 等路径 [Docs:self-host]。
-4. **架构可研究**：Clojure/ClojureScript + JVM backend + PostgreSQL + shared code/data structures，是大型产品里相对少见的函数式技术栈样本 [Docs:architecture]。
-5. **社区和维护活跃**：57k stars、3796 forks、近期 releases、community profile 87%，README 链接 community、learning center、contributing guide [GH:api][GH:releases][GH:community]。
+1. 浏览器里把编辑、原型、组件库与设计 token 放进团队协作流程。[GH]
+2. Flex、Grid 与 Inspect 提供与 Web 实现衔接的设计表达和 SVG/CSS/HTML 检视。[GH]
+3. 官方提供自托管指南和公开容器镜像。工作区、存储与服务可由团队控制。[Docs:self-host]
+4. 插件、API、webhook 与 MCP 面向不同的集成需求，能分别选用。[GH][Docs:MCP]
 
 ## 劣势
 
-1. **安全历史较重**：本次查询到的 4 个 GHSA 包含 critical account takeover 和 MCP RCE，说明攻击面不能轻视 [GH:advisories]。
-2. **自托管不是轻量服务**：JVM backend、frontend/exporter、PostgreSQL、媒体/资产、实时协作都需要容量规划和备份。
-3. **产品替代成本高**：设计工具高度依赖团队习惯、文件兼容、插件生态、协作性能和迁移路径；不能只凭开源属性替代 Figma。
-4. **MCP 带来高权限设计变更面**：官方 MCP docs 明确 AI client 可执行 create/rename/move/delete/restyle 等写操作，需要谨慎连接和小步可逆 [Docs:MCP]。
-5. **本次未做 self-host smoke test**：性能、升级、导入/导出、多人协作和插件/MCP 可靠性没有实际验证。
-
----
+1. PostgreSQL、素材、Valkey、导出器、反向代理、认证和邮件带来维护成本。大型实例升级需要额外排期。[Docs:self-host][GH:release][GH:runbook]
+2. 设计迁移要验证字体、布局、组件引用、交互和插件。具体到 FigCraft 交换，ZIP 路径已存在，语义保真依赖内容类型与原始资源。[GH:FigCraft]
+3. 导入、共享、权限和 MCP 有已披露的严重历史缺陷。版本与暴露面需要持续管理。[GH:advisories]
 
 ## 适合什么场景
 
-- 团队需要 self-hosted design/prototyping/design-system platform。
-- 对数据主权、开源许可、供应链透明度、避免 SaaS lock-in 有要求。
-- 想把设计 tokens、components、inspect mode、API/webhooks 和 AI/MCP 接入开发流程。
-- 研究 Clojure/ClojureScript 大型前后端产品架构。
-- 需要在开源生态里寻找 Figma-like 替代方案，并愿意做试点迁移验证。
+- 有运维能力且需要自托管的设计和工程团队。
+- 用共享组件、设计 token、布局规则和 Inspect 维持设计交付一致性。
+- 研究跨运行时文档语义、多人变更回放与浏览器渲染。
 
 ## 不适合什么场景
 
-- 只需要个人轻量画图或一次性 UI mockup。
-- 团队强依赖 Figma 特定插件、社区资源、企业协作功能且不准备迁移成本。
-- 无法维护 PostgreSQL、备份、升级、反向代理、权限和安全补丁的自托管团队。
-- 对近期 critical/high 安全历史零容忍、且不能快速升级的生产环境。
-- 希望 MCP/AI 自动改设计但没有 review、rollback、权限隔离流程的团队。
+- 单人以离线本地文件为主，希望避开服务端文件和账户体系的工作流。
+- 要求现有第三方插件、外部组件库和复杂原型直接迁移并完整保真的团队。
+- 自托管团队无法及时打补丁或验证数据库与素材恢复。
 
 ## 与类似项目对比
 
 | 项目 | 定位 | 相对本项目 |
 |------|------|-----------|
-| Figma | 主流商业云端设计协作平台 | Figma 生态与用户体验更强；Penpot 提供开源、自托管、MPL-2.0 和 open standards 路线 |
-| Lunacy | 设计工具 / Sketch/Figma-like | Lunacy 更偏桌面设计工具；Penpot 更强调 web collaboration、自托管与开源基础设施 |
-| Excalidraw | 轻量白板/草图协作 | Excalidraw 简单轻量；Penpot 面向完整 UI/design system/prototyping 工作流 |
-| Plasmic / builder 类工具 | visual development / design-to-code | 这些更接近低代码/页面生成；Penpot 的核心仍是设计平台与设计系统协作 |
+| FigCraft | Rust 原生设计与原型编辑器 | FigCraft 支持先离线编辑，再发布文件到预览阶段的协作服务。Penpot 以浏览器、团队项目和后端文件为中心。FigCraft 提供 Penpot 2.x ZIP 转换，存在字体与布局等限制。[GH:FigCraft][GH][Docs:arch] |
 
-上述对比是定位级比较，未对竞品按同一 10 维度框架深审。
-
----
+两篇条目均按同一 wiki 维度分析。本轮比较产品和状态边界，团队迁移和格式互操作仍待实测。
 
 ## 它能做什么
 
-capability 评分 4/5。
-
-Penpot 能提供：
-
-- browser/SaaS 或 self-hosted design/prototyping workspace [GH][Docs:self-host]；
-- real-time collaboration、design systems、tokens、components、variants [GH]；
-- inspect mode 输出 SVG/CSS/HTML，帮助 design-code handoff [GH]；
-- plugin system、API/webhooks、access tokens 和 integrations [GH]；
-- MCP server，把 AI agents 接入当前 Penpot file/page，执行读取和写入设计结构的操作 [Docs:MCP]；
-- 2.17.0 的 WASM/Skia prototype viewer 与扩展后的 token/plugin-API surface [GH:release-2.17]；
-- Docker Compose、Kubernetes/Helm、OpenShift/Rancher 等部署路径 [Docs:self-host]。
-
-不给 5：本条没有验证其与 Figma 全功能差距、复杂文件性能、企业治理、插件生态质量和迁移可靠性。
+评分 4/5。上游资料覆盖界面与原型、多人编辑、组件和变体、token、Flex/Grid 和 Inspect。对自动化，插件提供工作区操作接口，API 和 webhook 服务集成，MCP 可连接有相应访问权限的工作区。Enterprise 有另行标注的付费管理能力。复杂资产的迁移保真、设计生成代码的可交付程度和多人编辑负载需要在代表性项目上验收。[GH][Docs:MCP][GH:changes]
 
 ## 运行环境与资源占用
 
 | 场景 | CPU | 内存 | 存储 | 说明 |
 |------|-----|------|------|------|
-| 小团队 self-host | 中等 | 中等到高 | PostgreSQL + assets | JVM backend、frontend/exporter、数据库和媒体存储是主要负载 |
-| 大团队/复杂文件/多人协作 | 中等到高 | 高 | 高 | 实时协作、导出、文件资产、备份和并发访问需要单独容量规划 |
+| 小团队自托管 | 未实测 | 未实测 | 数据库、素材和备份 | 官方 Compose 样例包含 frontend、JVM backend、exporter、PostgreSQL、Valkey。[Docs:self-host] |
+| 复杂画布、频繁导出或大实例升级 | 分别观察浏览器、JVM 和导出器 | 同时考虑浏览器与服务端峰值 | 评估表增长和迁移空间 | 2.20.0 大实例 runbook 以数据库规模和配置为条件。[GH:release][GH:runbook] |
 
-- **运行时**：Clojure backend on JVM、ClojureScript/React frontend、PostgreSQL persistence；还有 exporter/common/render-wasm/plugins/mcp 等组件 [Docs:architecture][GH:local-scan]。
-- **操作系统**：官方 self-hosting 路径以 Docker/Kubernetes/Helm 等部署为主 [Docs:self-host]。
-- **Docker**：官方 self-hosting guide 首选之一是 docker compose；仓库含 docker 目录 [Docs:self-host][GH:local-scan]。
-- **GPU**：不需要。
-- **外部依赖**：PostgreSQL、对象/媒体存储、邮件/认证、反向代理/TLS、备份、MCP/AI client（若启用）。
+- **运行时** 浏览器 ClojureScript/React 与 WASM，服务端 Clojure/JVM，导出有单独服务。[Docs:arch][GH:render][Docs:self-host]
+- **操作系统** 自托管的可核验路径以容器部署为主。[Docs:self-host]
+- **Docker** Docker Hub 的 backend、frontend、exporter、mcp 公开仓库均查到 `2.20.0` 标签。[Docs:self-host]
+- **GPU** 服务端官方容器路径未列专用 GPU 前置条件。浏览器图形支持与设备性能需要验证。[GH:render][Docs:self-host]
+- **外部依赖** PostgreSQL、Valkey 等服务，加上实际部署选用的素材存储、邮件、身份系统或代理。[Docs:self-host]
 
-performance 评分 3/5。2.17.0 把 prototype viewer 从 SVG renderer 切到 WASM/Skia，是值得关注的渲染架构变化；但 release note 不等于独立性能实测，复杂文件、多人协作与 exporter/backend 资源占用仍未 benchmark，因此不调整评分 [GH:release-2.17]。
+资源效率暂评 3/5。Rust/Skia WASM 路径提供渲染架构证据。单页复杂度、多人延迟和导出吞吐均未实测。[GH:render][GH:changes]
 
 ## 上手体验
 
-评分 4/5。
-
-README 对 product value、self-hosting、community、resources、license 给出清晰入口；官方 technical guide 把 Docker Compose、Kubernetes/Helm 等路径列为主线 [GH][Docs:self-host]。对普通团队，先用 SaaS 试用、再 self-host 迁移是合理路径。
-
-扣分点：真正 self-host 仍涉及数据库、媒体、TLS、邮件、升级和备份；MCP/API/plugin 等高级能力也需要权限和安全理解。
+评分 4/5。浏览器试用和官方 Compose 提供两条清晰入口。部署时固定版本和镜像，先用小样验证编辑、重开、导出与恢复。已有实例升级 2.20.0 时，应核对旧存储变量、四个快照 RPC 新增的 `file-id` 要求和审计日志交接条件。官方 runbook 将手动大型库流程限定在特定规模和停机约束下。[GH][Docs:self-host][GH:release][GH:runbook]
 
 ## 代码质量
 
-评分 4/5。
+评分 4/5。以修改形状为例，前端事件产生可序列化的 redo/undo changes，共享 `process-changes` 在浏览器与 JVM 侧解释变更。`update-file` 检查编辑权限并按文件获取事务锁。符合条件的分组提交遇到变更错误时，源码可接受有效前缀并返回拒绝后缀。文件变更通过消息总线发通知，客户端的 `rebase-commits` 回撤待保存变更、应用远端变更并重放本地编辑。渲染器通过 WASM 消费形状状态，仓库有结构变更与 WASM 同步测试。[GH:changes][GH:render][GH:code]
 
-仓库结构大而有序：backend、frontend、common、exporter、render-wasm、plugins、mcp、docs 等模块清晰；current local scan 显示 5969 tracked files、671 test/spec/bench-ish paths、23 workflows，并有 CONTRIBUTING、SECURITY、CODE_OF_CONDUCT 与项目 manifests [GH:local-scan][GH:community]。
-
-不给 5：本条未运行测试、构建或审查关键协作/权限/MCP 代码；近期 advisories 也说明权限边界曾出现严重缺陷。
+上述流程读自固定的 `develop` 提交。本轮没有运行测试，也未核对每个内部细节已进入 2.20.0；跨端、存储和通知的故障边界仍值得实测。[GH:changes][GH:release]
 
 ## 可扩展性
 
-评分 4/5。
-
-Penpot 的扩展性主要来自 plugin system、API/webhooks、access tokens 和 MCP server [GH][Docs:MCP]。设计系统/tokens/components/variants 也让它能嵌入工程流程，而不是只做静态图。
-
-限制是扩展面即风险面：插件、API token、MCP key、当前 focused page、远程/本地 MCP 工具都可能改变设计文件；官方 MCP docs 也建议先 read-only、小步可逆、必要时断开 MCP [Docs:MCP]。
+评分 4/5。浏览器插件、访问令牌 API、webhook 和 MCP 分别面向交互、服务集成及 agent。在 MCP 的设计操作路径中，服务把任务交给已连接的工作区插件，再使用 Plugin API。仓库亦有直连后端的独立工具。远端可用 MCP key，也可在实例和客户端支持时使用 OAuth 签入。本地接入使用当前 Penpot 会话。自动化应先确认文件与页面，并以有限权限核对保存结果。[GH][Docs:MCP][GH:release]
 
 ## 文档质量
 
-评分 4/5。
-
-README、user guide、technical guide、architecture、self-hosting、contributing、MCP docs 都较完整 [GH][Docs:self-host][Docs:architecture][Docs:MCP]。文档不仅覆盖用户视角，也覆盖部署和开发者架构。
-
-不足是部分高级运维、安全和企业治理需要继续深入 docs 或实际部署；GHSA 修复版本与运行实例升级状态也需要用户自己核验。
+评分 4/5。用户、学习、自托管、架构、MCP 和贡献入口可分别查到。2.20.0 release 提供数据库迁移与 API 更新线索。实施时仍须把文档示例与本实例版本、配置和存储状态对齐。[GH][Docs:arch][Docs:self-host][Docs:MCP][GH:release][GH:runbook]
 
 ## 社区与成熟度
 
 | 维度 | 评分 | 说明 |
 |------|------|------|
-| 社区活跃度 | 4/5 | 57k stars、3796 forks、open issues 638 / open PRs 75、community profile 87%，外部 community 与 social links 完整 [GH:api][GH:issues-prs][GH:community] |
-| 成熟度 | 4/5 | 2015 建仓，release 活跃，2.17.0 于 2026-07-22 发布；作为产品已经较成熟，但 issue backlog、安全历史与渲染栈持续演进仍需关注 [GH:api][GH:releases][GH:release-2.17][GH:advisories] |
+| 社区活跃度 | 4/5 | 2026-12-15 快照 63,501 stars、4,564 forks，贡献者、社区和 PR 有活跃信号。GraphQL 记录 773 个 open issues、131 个 open PR。样本包括跨会话渲染、Inspect 本地化，属于公开报告。[GH:api][GH:community][GH:issues] |
+| 成熟度 | 4/5 | 2015 年建仓，有连续稳定版本与正式自托管路径。2.20.0 的迁移与 API 变更和现有积压增加团队升级成本。[GH:api][GH:release][GH:runbook][GH:issues] |
 
 ## 安全与风险
 
-评分 2/5。
+评分 2/5。2026-12-15 查询项目 GHSA 得到 37 个公开公告，其中 4 个 critical、11 个 high。抽样包括跨租户文件导入访问问题（受影响范围 2.4.0–2.18.6，公告列修复 2.18.7/2.19.0）、缩略图文件读取问题（修复 2.18.6）和 SVG 清理的后续修复（2.19.1）。历史账户接管及 MCP 公告的 API 版本字段需要结合各自分支和组件核验。公告统计描述公开历史，实例暴露性须逐项核对镜像、组件和配置。[GH:advisories]
 
-这里必须保守：本次 GitHub Security Advisories endpoint 仍返回 4 个 published advisories，包括：critical pre-authenticated account takeover、high unauthenticated MCP `/execute` RCE、high authenticated SSRF、high arbitrary file read；虽然记录了 patched versions，但它们都是设计协作平台关键攻击面上的严重信号 [GH:advisories]。2.17.0 的 CORS hardening 与 MCP concurrency limiter 是正面变化，却不能抹去这段历史，也不能替代部署级版本核验 [GH:release-2.17]。
-
-Penpot 的安全风险来自多个方向：多租户/团队权限、文件和媒体导入、插件/API token、MCP write operations、self-hosted deployment、PostgreSQL/asset storage、public web exposure。生产采用时，必须固定版本、快速升级、审查 MCP/插件权限、备份数据库和资产、配置 TLS/SSO/邮件、限制管理面暴露。安全评分 2/5 并非说最新版必然有已知未修漏洞，而是表示历史漏洞严重度和攻击面要求高度谨慎。
+自托管试点应使用受支持的修补版本，限制分享和管理入口，逐项验证角色和插件、MCP 的权限，保护 token 并演练数据库和素材恢复。源仓库采用 MPL-2.0，分发修改过的覆盖文件时需遵守其文件级义务。README 单列付费 Enterprise 能力，采购或分发前应核对目标功能与许可。[GH][Docs:MCP][Docs:self-host][GH:advisories]
 
 ## 学习价值
 
-Penpot 的学习价值很高：它让人看到一个非典型技术栈如何支撑大型协作产品，也展示了 design-code-AI 三者如何通过 tokens、inspect、API、plugin、MCP 连接。于 Develata，它比普通 work-tool app 更值得看，因为它既是产品，也是可研究的协作系统。
+可沿 `changes_builder.cljc` → `changes.cljs` → `files_update.clj` 追踪一次状态转移，观察 redo/undo 记录如何参与持久化、远端重放与渲染同步。再对照 FigCraft 的命令层和本地文档模型，比较两种编辑器如何安置撤销历史、协作排序和权限判断。[GH:changes][GH:render][GH:FigCraft]

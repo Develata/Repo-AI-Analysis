@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "count": 200,
+  "count": 201,
   "reports": [
     {
       "slug": "education-resourses/programming/programming-language-guides/go/go",
@@ -2596,7 +2596,7 @@
         "mcp"
       ],
       "primary_language": "Clojure",
-      "stars": 57295,
+      "stars": 63501,
       "status": "active",
       "ratings": {
         "capability": 4,
@@ -2611,9 +2611,9 @@
         "recommendation": 4
       },
       "overall_score": 3.7,
-      "last_checked": "2026-07-25",
-      "updated": "2026-07-25",
-      "summary": "Penpot 是少数真正成熟的开源设计平台之一，适合需要自托管、开放格式、设计系统和 design-code collaboration 的团队；但已披露的多个高危/严重 GHSA 使安全评分必须保守。"
+      "last_checked": "2026-12-15",
+      "updated": "2026-12-15",
+      "summary": "需要管理团队设计文件和设计系统，又希望掌握托管环境的团队值得试点 Penpot。生产采用取决于版本维护、权限验收和迁移演练。[GH][Docs:self-host][GH:release]"
     },
     {
       "slug": "ai-programs/agents/coding-agents/plandex",
@@ -5888,6 +5888,41 @@
       "last_checked": "2026-08-28",
       "updated": "2026-08-28",
       "summary": "Danus 把“多个 agent 找证明”收束为一条可审计的流水线：主 agent 分解问题，worker 逐条提交命题与证明，冷启动 verifier 决定是否写入 fact graph；它很适合研究 AI4Math orchestration，但 verified 在这里仍指 LLM 审核通过，不是 Lean/Coq kernel certificate"
+    },
+    {
+      "slug": "work-tools/design-tools/figcraft",
+      "route": "/analysis/work-tools/design-tools/figcraft",
+      "title": "FigCraft",
+      "repo_url": "https://github.com/storytold/figcraft",
+      "category": "work-tools/design-tools",
+      "directory": "work-tools/design-tools",
+      "tags": [
+        "design-tool",
+        "prototyping",
+        "rust",
+        "local-first",
+        "mcp",
+        "wasm"
+      ],
+      "primary_language": "Rust",
+      "stars": 6040,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 1,
+        "extensibility": 4,
+        "security": 3,
+        "recommendation": 3
+      },
+      "overall_score": 3.1,
+      "last_checked": "2026-12-15",
+      "updated": "2026-12-15",
+      "summary": "FigCraft 适合用本地文件做设计原型、用 CLI 或 agent 操作文档，以及研究 Rust 编辑器内核。项目仍处于 alpha，适合在副本上试用。[GH][Docs:MCP]"
     },
     {
       "slug": "ai-programs/ai-harness/skills/google-skills",
