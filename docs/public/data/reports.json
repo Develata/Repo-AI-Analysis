@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "count": 201,
+  "count": 215,
   "reports": [
     {
       "slug": "education-resourses/programming/programming-language-guides/go/go",
@@ -2438,6 +2438,38 @@
       "summary": "Maigret 是 username-based OSINT 工具，用一个用户名在 3000+ sites 上收集公开账号线索并生成 dossier。 [GH:readme]"
     },
     {
+      "slug": "education-resourses/interactive-teaching-tools/manim",
+      "route": "/analysis/education-resourses/interactive-teaching-tools/manim",
+      "title": "Manim",
+      "repo_url": "https://github.com/ManimCommunity/manim",
+      "category": "education-resourses/interactive-teaching-tools",
+      "directory": "education-resourses/interactive-teaching-tools",
+      "tags": [
+        "math-visualization",
+        "animation-engine",
+        "teaching-content"
+      ],
+      "primary_language": "Python",
+      "stars": 44962,
+      "status": "active",
+      "ratings": {
+        "capability": 4,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 5,
+        "community": 4,
+        "maturity": 3,
+        "extensibility": 4,
+        "security": 3,
+        "recommendation": 4
+      },
+      "overall_score": 3.7,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "程序化数学动画渲染。"
+    },
+    {
       "slug": "ai-programs/ai-harness/memory/mempalace",
       "route": "/analysis/ai-programs/ai-harness/memory/mempalace",
       "title": "MemPalace",
@@ -4041,6 +4073,38 @@
       "summary": "oh-my-openagent 适合已经重度使用 OpenCode、愿意承担高复杂度配置与安全边界管理、希望把单个 coding agent 扩展成多模型协作团队的 advanced users；它很强，但不是稳态轻量工具。"
     },
     {
+      "slug": "education-resourses/education-agents/openmaic",
+      "route": "/analysis/education-resourses/education-agents/openmaic",
+      "title": "OpenMAIC",
+      "repo_url": "https://github.com/THU-MAIC/OpenMAIC",
+      "category": "education-resourses/education-agents",
+      "directory": "education-resourses/education-agents",
+      "tags": [
+        "ai-classroom",
+        "multi-agent",
+        "project-based-learning"
+      ],
+      "primary_language": "TypeScript",
+      "stars": 49320,
+      "status": "active",
+      "ratings": {
+        "capability": 4,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 4,
+        "maturity": 3,
+        "extensibility": 4,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 3.4,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "支持插话和测验的 AI 课堂。"
+    },
+    {
       "slug": "document-processing/editors/overleaf",
       "route": "/analysis/document-processing/editors/overleaf",
       "title": "Overleaf",
@@ -4731,6 +4795,38 @@
       "last_checked": "2026-07-13",
       "updated": "2026-05-27",
       "summary": "面向基础设施工程师的可复现包管理器，基于函数式编程范式实现原子升级/回滚、声明式系统配置和跨机器环境复制——功能极其强大，但学习曲线极其陡峭。"
+    },
+    {
+      "slug": "education-resourses/interactive-teaching-tools/ohmwork",
+      "route": "/analysis/education-resourses/interactive-teaching-tools/ohmwork",
+      "title": "ohmwork",
+      "repo_url": "https://github.com/linjiejim/ohmwork",
+      "category": "education-resourses/interactive-teaching-tools",
+      "directory": "education-resourses/interactive-teaching-tools",
+      "tags": [
+        "electronics",
+        "interactive-learning",
+        "circuit-schematics"
+      ],
+      "primary_language": "TypeScript",
+      "stars": 1812,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 4,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 3,
+        "recommendation": 4
+      },
+      "overall_score": 3.3,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "可调参数的电路实验。"
     },
     {
       "slug": "document-processing/document-conversion/pdfmathtranslate",
@@ -5997,6 +6093,38 @@
       "summary": "Iteris 面向的不是单次“请证明”，而是计算数学研究循环：agent 读文献、提出/执行实验、沉淀 facts、分派后续任务、做多种 verification，再把结果组织成报告；它的研究方法很有启发，但最终正确性仍要求专家审查，且运行 agent 默认拥有广泛 workspace 权限 [GH:readme][Paper:Iteris]。"
     },
     {
+      "slug": "education-resourses/education-agents/learnharness",
+      "route": "/analysis/education-resourses/education-agents/learnharness",
+      "title": "LearnHarness",
+      "repo_url": "https://github.com/amosblomqvist/learnharness",
+      "category": "education-resourses/education-agents",
+      "directory": "education-resourses/education-agents",
+      "tags": [
+        "ai-tutor",
+        "learning-agent",
+        "knowledge-graph"
+      ],
+      "primary_language": "TypeScript",
+      "stars": 19337,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 4,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 3.1,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "按学生作答调整教学。"
+    },
+    {
       "slug": "programming/security/microsoft-mxc",
       "route": "/analysis/programming/security/microsoft-mxc",
       "title": "Microsoft eXecution Container",
@@ -6219,6 +6347,38 @@
       "summary": "ustc-iwan 适合有授权 USTC iWAN 账号、希望在 Linux 上做选择性 TUN 路由，或在 macOS/Windows/Linux 上以 rootless SOCKS5 方式访问指定 TCP/IPv4 目标的用户 [GH:readme]。"
     },
     {
+      "slug": "education-resourses/interactive-teaching-tools/whiteboard-ai-tutor",
+      "route": "/analysis/education-resourses/interactive-teaching-tools/whiteboard-ai-tutor",
+      "title": "Whiteboard AI Tutor",
+      "repo_url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "category": "education-resourses/interactive-teaching-tools",
+      "directory": "education-resourses/interactive-teaching-tools",
+      "tags": [
+        "whiteboard",
+        "teaching-protocol",
+        "benchmark"
+      ],
+      "primary_language": "HTML",
+      "stars": 663,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 4,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 3,
+        "recommendation": 3
+      },
+      "overall_score": 3.1,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "教学白板协议与模型评测。"
+    },
+    {
       "slug": "programming/security/bumblebee",
       "route": "/analysis/programming/security/bumblebee",
       "title": "Bumblebee",
@@ -6366,6 +6526,38 @@
       "last_checked": "2026-07-19",
       "updated": "2026-05-31",
       "summary": "`anthropics/knowledge-work-plugins` 是 Anthropic 将 Claude Cowork 从“通用 agent”推向“角色化知识工作 agent”的样板库：每个 plugin 用 markdown/JSON 文件声明 skills、commands、MCP connectors 和角色流程，让 Claude 更像某个业务"
+    },
+    {
+      "slug": "education-resourses/interactive-teaching-tools/math-to-manim",
+      "route": "/analysis/education-resourses/interactive-teaching-tools/math-to-manim",
+      "title": "Math-To-Manim",
+      "repo_url": "https://github.com/HarleyCoops/Math-To-Manim",
+      "category": "education-resourses/interactive-teaching-tools",
+      "directory": "education-resourses/interactive-teaching-tools",
+      "tags": [
+        "math-visualization",
+        "teaching-content",
+        "llm-code-generation"
+      ],
+      "primary_language": "Python",
+      "stars": 3433,
+      "status": "active",
+      "ratings": {
+        "capability": 4,
+        "usability": 2,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 4,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 3,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "由讲解提纲生成数学动画。"
     },
     {
       "slug": "document-processing/editors/markdown/mdview",
@@ -6836,6 +7028,38 @@
       "summary": "Khazix Skills 适合中文 Agent power user 和 skill author 挑选其中一两个方法做审查后试用；它有少数很具体、很有产品感的实现，但整个仓库仍是年轻的单人 skill pack，不宜被近 1.9 万 stars 诱导为“整包可信、跨 40+ Agent 行为一致”。"
     },
     {
+      "slug": "education-resourses/interactive-teaching-tools/manicule",
+      "route": "/analysis/education-resourses/interactive-teaching-tools/manicule",
+      "title": "Manicule",
+      "repo_url": "https://github.com/Kombuchameister/Manicule",
+      "category": "education-resourses/interactive-teaching-tools",
+      "directory": "education-resourses/interactive-teaching-tools",
+      "tags": [
+        "handwriting",
+        "math-tutoring",
+        "whiteboard"
+      ],
+      "primary_language": "Swift",
+      "stars": 31,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 2,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 3,
+        "recommendation": 3
+      },
+      "overall_score": 2.9,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "手写笔记和语音辅导。"
+    },
+    {
       "slug": "ai-programs/ai-harness/memory/memorix",
       "route": "/analysis/ai-programs/ai-harness/memory/memorix",
       "title": "Memorix",
@@ -7055,6 +7279,38 @@
       "summary": "Future AGI 是一个把 evals、tracing、simulations、guardrails、AI gateway、datasets 和 prompt optimization 收束到同一反馈闭环里的 agent infrastructure monorepo；它值得进入 wiki 作为“agent quality / observability"
     },
     {
+      "slug": "education-resourses/education-models-training/omni-edu",
+      "route": "/analysis/education-resourses/education-models-training/omni-edu",
+      "title": "Omni-Edu",
+      "repo_url": "https://github.com/haolpku/Omni-Edu",
+      "category": "education-resourses/education-models-training",
+      "directory": "education-resourses/education-models-training",
+      "tags": [
+        "k-12",
+        "education-llm",
+        "multimodal"
+      ],
+      "primary_language": "Python",
+      "stars": 2066,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 2,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.8,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "面向 K–12 的图文模型。"
+    },
+    {
       "slug": "ai-programs/ai-harness/skills/openai-skills",
       "route": "/analysis/ai-programs/ai-harness/skills/openai-skills",
       "title": "OpenAI Skills",
@@ -7268,6 +7524,38 @@
       "summary": "MDViewer 面向想在 macOS 阅读本地 Markdown 并利用 Finder 预览的用户，但其未签名发布包会使核心 Quick Look 体验无法作为开箱即用承诺。[GH:readme]"
     },
     {
+      "slug": "education-resourses/education-models-training/pedagogicalrl",
+      "route": "/analysis/education-resourses/education-models-training/pedagogicalrl",
+      "title": "PedagogicalRL",
+      "repo_url": "https://github.com/eth-lre/PedagogicalRL",
+      "category": "education-resourses/education-models-training",
+      "directory": "education-resourses/education-models-training",
+      "tags": [
+        "math-tutoring",
+        "reinforcement-learning",
+        "grpo"
+      ],
+      "primary_language": "Python",
+      "stars": 57,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 2,
+        "performance": 2,
+        "code_quality": 3,
+        "documentation": 3,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.5,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "用模拟学生训练数学导师。"
+    },
+    {
       "slug": "ai-programs/agents/math-agents/rethlas",
       "route": "/analysis/ai-programs/agents/math-agents/rethlas",
       "title": "Rethlas",
@@ -7302,6 +7590,166 @@
       "last_checked": "2026-08-28",
       "updated": "2026-08-28",
       "summary": "Rethlas 是一套容易读懂的双 agent 数学推理原型：generation agent 生成 informal proof blueprint，verification agent 通过 HTTP 返回结构化 LLM verdict；它适合学习最小 worker–verifier loop，但不能把 `blueprint_verified.md` 理"
+    },
+    {
+      "slug": "education-resourses/interactive-teaching-tools/dsh-kd1-anime",
+      "route": "/analysis/education-resourses/interactive-teaching-tools/dsh-kd1-anime",
+      "title": "dsh-kd1-anime",
+      "repo_url": "https://github.com/Enthusjast/dsh-kd1-anime",
+      "category": "education-resourses/interactive-teaching-tools",
+      "directory": "education-resourses/interactive-teaching-tools",
+      "tags": [
+        "math-visualization",
+        "manimgx",
+        "deepseek-harness"
+      ],
+      "primary_language": "TypeScript",
+      "stars": 0,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 2,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 2,
+        "community": 1,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 3,
+        "recommendation": 2
+      },
+      "overall_score": 2.4,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "为宿主绘制可回看图解。"
+    },
+    {
+      "slug": "education-resourses/education-models-training/socraticlm",
+      "route": "/analysis/education-resourses/education-models-training/socraticlm",
+      "title": "SocraticLM",
+      "repo_url": "https://github.com/Ljyustc/SocraticLM",
+      "category": "education-resourses/education-models-training",
+      "directory": "education-resourses/education-models-training",
+      "tags": [
+        "math-tutoring",
+        "socratic-teaching",
+        "synthetic-dialogue"
+      ],
+      "primary_language": "Python",
+      "stars": 189,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 2,
+        "performance": 2,
+        "code_quality": 3,
+        "documentation": 3,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 2,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.4,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "苏格拉底式数学习题对话。"
+    },
+    {
+      "slug": "education-resourses/education-agents/trace",
+      "route": "/analysis/education-resourses/education-agents/trace",
+      "title": "Trace",
+      "repo_url": "https://github.com/saintade/trace",
+      "category": "education-resourses/education-agents",
+      "directory": "education-resourses/education-agents",
+      "tags": [
+        "ai-tutor",
+        "voice",
+        "whiteboard"
+      ],
+      "primary_language": "TypeScript",
+      "stars": 0,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 3,
+        "community": 1,
+        "maturity": 1,
+        "extensibility": 2,
+        "security": 2,
+        "recommendation": 2
+      },
+      "overall_score": 2.3,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "可插话的语音白板辅导。"
+    },
+    {
+      "slug": "education-resourses/education-models-training/educhat",
+      "route": "/analysis/education-resourses/education-models-training/educhat",
+      "title": "EduChat",
+      "repo_url": "https://github.com/ECNU-ICALK/EduChat",
+      "category": "education-resourses/education-models-training",
+      "directory": "education-resourses/education-models-training",
+      "tags": [
+        "education-llm",
+        "socratic-tutoring",
+        "essay-feedback"
+      ],
+      "primary_language": "Jupyter Notebook",
+      "stars": 974,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 2,
+        "performance": 2,
+        "code_quality": 2,
+        "documentation": 3,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 2,
+        "security": 2,
+        "recommendation": 2
+      },
+      "overall_score": 2.2,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "教育对话模型及演示。"
+    },
+    {
+      "slug": "education-resourses/education-models-training/muduollm",
+      "route": "/analysis/education-resourses/education-models-training/muduollm",
+      "title": "MuduoLLM",
+      "repo_url": "https://github.com/ERC-ITEA/MuduoLLM",
+      "category": "education-resourses/education-models-training",
+      "directory": "education-resourses/education-models-training",
+      "tags": [
+        "k-12",
+        "education-llm",
+        "curriculum-alignment"
+      ],
+      "primary_language": "未识别",
+      "stars": 85,
+      "status": "active",
+      "ratings": {
+        "capability": 2,
+        "usability": 2,
+        "performance": 2,
+        "code_quality": 1,
+        "documentation": 3,
+        "community": 1,
+        "maturity": 2,
+        "extensibility": 2,
+        "security": 2,
+        "recommendation": 2
+      },
+      "overall_score": 1.9,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "面向初中理科的教育模型。"
     }
   ]
 }
