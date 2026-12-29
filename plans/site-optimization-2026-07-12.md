@@ -19,7 +19,7 @@ Preserve Repo-AI-Analysis as a static, Markdown-first VitePress site while impro
 - Generated report data omits evidence-only fields and is runtime-validated before use.
 - Loading, load failure, empty corpus, and empty filter states are visible and recoverable.
 - Home report data is server-rendered from a route-local build-time summary no larger than 10 KiB gzip and never waits for a client-side reports request.
-- Unified search returns quick repository matches from a projection no larger than 35 KiB gzip, then progressively enriches results from chunked Pagefind full text without emitting VitePress's monolithic local-search index.
+- Unified search loads the quick repository projection when the dialog opens, then progressively enriches results from chunked Pagefind full text without emitting VitePress's monolithic local-search index. The built quick projection has a 5 MB uncompressed ceiling; exceeding 128 KiB gzip emits a warning without blocking publication.
 - Home taxonomy links open the corresponding Analysis filter.
 - Analysis filters/sort/page are URL-restorable; result pages are bounded.
 - Compare exposes selected repositories, limits comparison cardinality, has a legend/text alternative, and supports shareable URL state.

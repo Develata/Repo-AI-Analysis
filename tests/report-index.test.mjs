@@ -110,8 +110,6 @@ test('the checked-in corpus satisfies the report contract', () => {
   assert.ok(gzipBytes <= 10 * 1024, `home summary exceeds 10 KiB gzip budget: ${gzipBytes} bytes`);
 
   const quick = buildQuickSearchIndex(payload.reports);
-  const quickGzipBytes = zlib.gzipSync(JSON.stringify(quick), { level: 9 }).byteLength;
   assert.equal(quick.count, payload.count);
   assert.ok(quick.items.every((item) => item.route.startsWith('/analysis/')));
-  assert.ok(quickGzipBytes <= 35 * 1024, `quick search index exceeds 35 KiB gzip budget: ${quickGzipBytes} bytes`);
 });

@@ -4,6 +4,9 @@ import process from 'node:process';
 import zlib from 'node:zlib';
 import { validatePagefindCoverage } from './pagefind-validation.mjs';
 
+const QUICK_SEARCH_RAW_LIMIT_BYTES = 5_000_000;
+const QUICK_SEARCH_GZIP_WARNING_BYTES = 128 * 1024;
+
 const root = process.cwd();
 const distDir = path.join(root, 'docs', '.vitepress', 'dist');
 const sourceReportsPath = path.join(root, 'docs', 'public', 'data', 'reports.json');
@@ -37,7 +40,10 @@ requireFile(reportsPath);
 if (!fs.readFileSync(sourceReportsPath).equals(fs.readFileSync(reportsPath))) fail('built reports index differs from the generated source index');
 requireFile(sourceQuickSearchPath);
 requireFile(quickSearchPath);
-if (!fs.readFileSync(sourceQuickSearchPath).equals(fs.readFileSync(quickSearchPath))) fail('built quick search index differs from the generated source index');
+const quickRawBytes = fs.statSync(quickSearchPath).size;
+if (quickRawBytes > QUICK_SEARCH_RAW_LIMIT_BYTES) fail(`quick search index exceeds 5 MB uncompressed safety ceiling: ${quickRawBytes} bytes`);
+const quickBytes = fs.readFileSync(quickSearchPath);
+if (!fs.readFileSync(sourceQuickSearchPath).equals(quickBytes)) fail('built quick search index differs from the generated source index');
 requireFile(rssPath);
 const coreRoutes = ['index.html', 'analysis/index.html', 'compare/index.html'];
 for (const route of coreRoutes) requireFile(path.join(distDir, route));
@@ -101,11 +107,14 @@ try {
 } catch (error) {
   fail(error instanceof Error ? error.message : String(error));
 }
-const quick = JSON.parse(fs.readFileSync(quickSearchPath, 'utf8'));
+const quick = JSON.parse(quickBytes.toString('utf8'));
 if (quick.schema_version !== 1 || !Array.isArray(quick.items) || quick.count !== quick.items.length) fail('invalid quick search index');
 if (quick.count !== index.count) fail('quick search and reports counts differ');
-const quickGzipBytes = zlib.gzipSync(JSON.stringify(quick), { level: 9 }).byteLength;
-if (quickGzipBytes > 35 * 1024) fail(`quick search index exceeds 35 KiB gzip budget: ${quickGzipBytes} bytes`);
+const quickGzipBytes = zlib.gzipSync(quickBytes, { level: 9 }).byteLength;
+if (quickGzipBytes > QUICK_SEARCH_GZIP_WARNING_BYTES) {
+  // The publication wrapper forwards stdout on success, not stderr.
+  console.log(`[validate-build] WARNING: quick search index exceeds 128 KiB gzip performance target: ${quickGzipBytes} bytes`);
+}
 
 const rss = fs.readFileSync(rssPath, 'utf8');
 const items = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/gu)].map((match) => match[1]);
@@ -117,4 +126,4 @@ const dates = items.map((item) => Date.parse(item.match(/<pubDate>([^<]+)<\/pubD
 if (dates.some((date) => !Number.isFinite(date))) fail('RSS contains an invalid publication date');
 if (dates.some((date, indexValue) => indexValue > 0 && date > dates[indexValue - 1])) fail('RSS items are not newest-first');
 
-console.log(`Validated build: ${index.count} reports, ${items.length} RSS items, ${quickGzipBytes} B quick search gzip, ${pagefindCoverage.eligiblePages} Pagefind pages.`);
+console.log(`Validated build: ${index.count} reports, ${items.length} RSS items, ${quickRawBytes} B raw / ${quickGzipBytes} B gzip quick search, ${pagefindCoverage.eligiblePages} Pagefind pages.`);

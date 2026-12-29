@@ -16,6 +16,8 @@ npm run check
 
 This runs Node contract tests, `vue-tsc`, the production build, and generated-route/RSS/asset validation.
 
+The build validator reports both raw and gzip sizes for `search-quick.json`. Above 128 KiB gzip it logs a performance warning without blocking publication; above 5 MB uncompressed (5,000,000 bytes) it fails the build. The quick index loads when the search dialog opens, not on initial page load.
+
 3. Commit `docs/analysis/`, both generated JSON projections under `docs/public/data/`, and the relevant source changes.
 
 For a direct import from a local or mounted server directory:
