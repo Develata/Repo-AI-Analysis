@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "count": 215,
+  "count": 222,
   "reports": [
     {
       "slug": "education-resourses/programming/programming-language-guides/go/go",
@@ -4653,6 +4653,46 @@
       "summary": "面向 Windows 单机玩家的 trainer 管理器：把 Fling、XiaoXing、Cheat Tables、GCM/社区上传 trainer 聚合到一个桌面 dashboard 中，降低“到处找修改器”的摩擦，但安全信任边界天然较重。"
     },
     {
+      "slug": "ai-programs/ai-harness/knowledge-base/gbrain",
+      "route": "/analysis/ai-programs/ai-harness/knowledge-base/gbrain",
+      "title": "GBrain",
+      "repo_url": "https://github.com/garrytan/gbrain",
+      "category": "ai-programs/ai-harness/knowledge-base",
+      "directory": "ai-programs/ai-harness/knowledge-base",
+      "tags": [
+        "knowledge-base",
+        "rag",
+        "agent-memory",
+        "markdown",
+        "knowledge-graph",
+        "mcp",
+        "agent-skills",
+        "hermes",
+        "claude-code",
+        "typescript",
+        "postgresql"
+      ],
+      "primary_language": "TypeScript",
+      "stars": 34750,
+      "status": "active",
+      "ratings": {
+        "capability": 4,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 4,
+        "maturity": 2,
+        "extensibility": 4,
+        "security": 3,
+        "recommendation": 3
+      },
+      "overall_score": 3.3,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "适合想让多个 agent 从同一批 Markdown 决策与笔记找回原始依据的个人开发者。 [Docs]"
+    },
+    {
       "slug": "ai-programs/ai-harness/memory/graphiti",
       "route": "/analysis/ai-programs/ai-harness/memory/graphiti",
       "title": "Graphiti",
@@ -5306,6 +5346,41 @@
       "last_checked": "2026-07-24",
       "updated": "2026-07-24",
       "summary": "Volcengine 的 Agent context database 已扩展到官方 image、server、Helper 与多 coding-agent integrations；上手面改善，但系统重量、AGPL 主体许可与快速变动仍使个人 Hermes memory 不宜优先 [GH:releases-current][README:current]。"
+    },
+    {
+      "slug": "ai-programs/agents/math-agents/osverify",
+      "route": "/analysis/ai-programs/agents/math-agents/osverify",
+      "title": "OSVerify",
+      "repo_url": "https://github.com/OSVerify/OSVerify",
+      "category": "ai-programs/agents/math-agents",
+      "directory": "ai-programs/agents/math-agents",
+      "tags": [
+        "ai-for-math",
+        "math-agent",
+        "proof-review",
+        "llm-verifier",
+        "codex",
+        "python"
+      ],
+      "primary_language": "Python",
+      "stars": 41,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 2,
+        "maturity": 3,
+        "extensibility": 3,
+        "security": 3,
+        "recommendation": 4
+      },
+      "overall_score": 3.2,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "OSVerify 为专家时间有限的数学团队筛查候选解答，将找错、核验和反馈审计交给不同的 LLM 会话，最终结论由专家确认 [GH:readme][GH:runtime]。"
     },
     {
       "slug": "games/game-content-platforms/pumpkin",
@@ -7060,6 +7135,40 @@
       "summary": "手写笔记和语音辅导。"
     },
     {
+      "slug": "ai-programs/agents/math-agents/mechmath-agent-team",
+      "route": "/analysis/ai-programs/agents/math-agents/mechmath-agent-team",
+      "title": "MechMath Agent Team",
+      "repo_url": "https://github.com/MechMath/MechMath-agent-team",
+      "category": "ai-programs/agents/math-agents",
+      "directory": "ai-programs/agents/math-agents",
+      "tags": [
+        "ai-for-math",
+        "math-agent",
+        "lean4",
+        "proof-generation",
+        "knowledge-base"
+      ],
+      "primary_language": "Python",
+      "stars": 11,
+      "status": "active",
+      "ratings": {
+        "capability": 4,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.9,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "面向会审读自然语言证明、能管理 Lean 项目的研究者，把探索路线、待证命题、形式化结果和参考资料保存在同一项目中 [GH:readme]。"
+    },
+    {
       "slug": "ai-programs/ai-harness/memory/memorix",
       "route": "/analysis/ai-programs/ai-harness/memory/memorix",
       "title": "Memorix",
@@ -7131,6 +7240,75 @@
       "last_checked": "2026-07-22",
       "updated": "2026-07-22",
       "summary": "OpenAI Plugins 已不只是若干格式 examples：它同时承载 Codex official default marketplace 的 registry metadata 和 180 个可发现 plugin；官方分发降低 discovery 摩擦，但每个插件的认证、外部服务、代码与许可仍需单独审计 [GH:readme][GH:marketp"
+    },
+    {
+      "slug": "ai-programs/agents/math-agents/rethlas-osv",
+      "route": "/analysis/ai-programs/agents/math-agents/rethlas-osv",
+      "title": "Rethlas-OSV",
+      "repo_url": "https://github.com/OSVerify/Rethlas-OSV",
+      "category": "ai-programs/agents/math-agents",
+      "directory": "ai-programs/agents/math-agents",
+      "tags": [
+        "ai-for-math",
+        "math-agent",
+        "proof-generation",
+        "llm-verifier",
+        "codex",
+        "desktop"
+      ],
+      "primary_language": "Python",
+      "stars": 13,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 4,
+        "documentation": 4,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.9,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "面向要给自然语言证明草稿做多轮筛查的研究者，提供 CLI、桌面端和本地 Web GUI。最终是否接受由人判断 [GH:readme][GH:guide]。"
+    },
+    {
+      "slug": "ai-programs/agents/math-agents/the-agentic-researcher",
+      "route": "/analysis/ai-programs/agents/math-agents/the-agentic-researcher",
+      "title": "The Agentic Researcher",
+      "repo_url": "https://github.com/ZIB-IOL/The-Agentic-Researcher",
+      "category": "ai-programs/agents/math-agents",
+      "directory": "ai-programs/agents/math-agents",
+      "tags": [
+        "ai-for-math",
+        "math-agent",
+        "machine-learning",
+        "containers",
+        "shell"
+      ],
+      "primary_language": "Shell",
+      "stars": 123,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 3,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.9,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "给希望用现有编程智能体开展数学推导和机器学习实验的研究者一套容器入口与跨会话记录约定 [GH:readme][GH:workflow]。"
     },
     {
       "slug": "document-processing/document-conversion/zotero-pdf2zh",
@@ -7279,6 +7457,41 @@
       "summary": "Future AGI 是一个把 evals、tracing、simulations、guardrails、AI gateway、datasets 和 prompt optimization 收束到同一反馈闭环里的 agent infrastructure monorepo；它值得进入 wiki 作为“agent quality / observability"
     },
     {
+      "slug": "ai-programs/agents/math-agents/math-research-workflow",
+      "route": "/analysis/ai-programs/agents/math-agents/math-research-workflow",
+      "title": "math-research-workflow",
+      "repo_url": "https://github.com/pandaycxie/math-research-workflow",
+      "category": "ai-programs/agents/math-agents",
+      "directory": "ai-programs/agents/math-agents",
+      "tags": [
+        "ai-for-math",
+        "math-agent",
+        "codex",
+        "agent-skills",
+        "proof-refactoring",
+        "latex"
+      ],
+      "primary_language": "Python",
+      "stars": 2,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 3,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 2,
+        "security": 3,
+        "recommendation": 3
+      },
+      "overall_score": 2.8,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "适合想让长期数学研究可续接、关键结论可回查的 Codex 用户。复用前需向作者确认授权 [GH:readme][GH:tree][GH:api]。"
+    },
+    {
       "slug": "education-resourses/education-models-training/omni-edu",
       "route": "/analysis/education-resourses/education-models-training/omni-edu",
       "title": "Omni-Edu",
@@ -7380,6 +7593,43 @@
       "last_checked": "2026-08-28",
       "updated": "2026-08-28",
       "summary": "Earthworm 更像“带键盘输入的句子构造英语课程平台”，适合研究英语句法/连词和课程型学习流，不应被误当作 Monkeytype 或 keybr.com 那类纯 typing tutor。[GH:readme]"
+    },
+    {
+      "slug": "ai-programs/agents/math-agents/pharos",
+      "route": "/analysis/ai-programs/agents/math-agents/pharos",
+      "title": "Pharos",
+      "repo_url": "https://github.com/frenzymath/Pharos",
+      "category": "ai-programs/agents/math-agents",
+      "directory": "ai-programs/agents/math-agents",
+      "tags": [
+        "ai-for-math",
+        "math-agent",
+        "multi-agent",
+        "fact-graph",
+        "llm-verifier",
+        "codex",
+        "mcp",
+        "python"
+      ],
+      "primary_language": "Python",
+      "stars": 59,
+      "status": "active",
+      "ratings": {
+        "capability": 3,
+        "usability": 2,
+        "performance": 3,
+        "code_quality": 3,
+        "documentation": 4,
+        "community": 2,
+        "maturity": 2,
+        "extensibility": 3,
+        "security": 2,
+        "recommendation": 3
+      },
+      "overall_score": 2.7,
+      "last_checked": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "Pharos 为需要并行探索数学猜想的研究者保留路线、失败尝试和证明依赖，由独立会话中的语言模型审核事实入库 [GH:architecture]。"
     },
     {
       "slug": "programming/data/vector-search/turbovec",
